@@ -1,0 +1,38 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.logo--stacked {
+  flex-direction: column;
+  gap: 6px;
+}
+
+.logo__icon { display: inline-flex; }
+
+.logo__text {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+}
+
+.logo__wordmark {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-accent-2);
+}
+
+.logo__tagline {
+  margin-top: 6px;
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-text-muted-light);
+}
+
+.logo--inline .logo__text { align-items: flex-start; }
